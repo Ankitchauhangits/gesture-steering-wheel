@@ -1,0 +1,14 @@
+# Gesture-Controlled Virtual Steering Wheel
+# Requirements based on the supplied project source code
+
+# Computer Vision
+opencv-python==4.10.0.84
+
+# Hand Tracking / Gesture Recognition
+mediapipe==0.10.14
+
+# Numerical Processing
+numpy==1.26.4
+
+# Virtual Xbox 360 Controller
+vgamepad==0.1.0
